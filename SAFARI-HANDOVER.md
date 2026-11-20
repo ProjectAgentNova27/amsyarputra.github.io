@@ -1,6 +1,6 @@
 # Safari refinement release
 
-Prepared 9 October 2026; owner approved publication 10 October 2026, Asia/Singapore.
+Prepared 9 October 2026; owner approved publication 10 October 2026.
 Based on deployed a8b270f. Static architecture, approved
 ap. geometry, destinations, service keys, status/Worker contracts and favicon stay.
 

@@ -30,7 +30,7 @@ const SERVICES = [
   },
   {
     key: "lab",
-    name: "Amsyar Lab",
+    name: "ap. Lab",
     url: "https://lab.amsyarputra.net",
     description: "Image, media, OCR and file tools; temporary server uploads. Cloudflare Access required.",
     access: "cloudflare-access"
@@ -48,34 +48,6 @@ const SERVICES = [
     url: "https://amsyarputra.net",
     description: "Public GitHub Pages homepage",
     access: "public"
-  },
-  {
-    key: "home",
-    name: "Home Dashboard",
-    url: "https://home.amsyarputra.net",
-    description: "Main private home dashboard",
-    access: "cloudflare-access"
-  },
-  {
-    key: "dns",
-    name: "Technitium DNS",
-    url: "https://dns.amsyarputra.net",
-    description: "DNS admin and local resolver",
-    access: "cloudflare-access"
-  },
-  {
-    key: "docker",
-    name: "Docker",
-    url: "https://docker.amsyarputra.net",
-    description: "Portainer container management",
-    access: "cloudflare-access"
-  },
-  {
-    key: "files",
-    name: "Files",
-    url: "https://files.amsyarputra.net",
-    description: "File Browser web file manager",
-    access: "cloudflare-access"
   },
   {
     key: "drop",
@@ -133,34 +105,6 @@ const SERVICES = [
     url: "https://paste.amsyarputra.net",
     description: "Encrypted paste sharing service",
     access: "cloudflare-access"
-  },
-  {
-    key: "beszel",
-    name: "Beszel",
-    url: "https://beszel.amsyarputra.net",
-    description: "Mac mini host metrics and container monitoring",
-    access: "cloudflare-access"
-  },
-  {
-    key: "router",
-    name: "Router",
-    url: "https://router.amsyarputra.net",
-    description: "ASUS router administration",
-    access: "cloudflare-access"
-  },
-  {
-    key: "sunshine",
-    name: "Sunshine Admin",
-    url: "https://sunshine.amsyarputra.net",
-    description: "Game streaming host admin",
-    access: "cloudflare-access"
-  },
-  {
-    key: "actions",
-    name: "OliveTin Actions",
-    url: "https://actions.amsyarputra.net",
-    description: "Protected action panel for safe Mac mini maintenance tasks",
-    access: "cloudflare-access"
   }
 ];
 
@@ -216,7 +160,7 @@ async function handlePortalStatus(request, env) {
     request,
     {
       status: offline === 0 ? "ok" : "degraded",
-      service: "amsyarputra.net home portal",
+      service: "ap. Mini Hosting portal",
       checked_at: checkedAt,
       total,
       online,

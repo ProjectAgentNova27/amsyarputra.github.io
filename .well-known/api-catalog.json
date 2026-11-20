@@ -46,7 +46,7 @@
         },
         {
           "href": "https://lab.amsyarputra.net",
-          "title": "Amsyar Lab - Cloudflare Access required; temporary server uploads",
+          "title": "ap. Lab - Cloudflare Access required; temporary server uploads",
           "type": "text/html"
         },
         {
@@ -60,28 +60,8 @@
           "type": "text/html"
         },
         {
-          "href": "https://home.amsyarputra.net",
-          "title": "Home Dashboard",
-          "type": "text/html"
-        },
-        {
-          "href": "https://dns.amsyarputra.net",
-          "title": "Technitium DNS",
-          "type": "text/html"
-        },
-        {
-          "href": "https://docker.amsyarputra.net",
-          "title": "Docker / Portainer",
-          "type": "text/html"
-        },
-        {
-          "href": "https://files.amsyarputra.net",
-          "title": "File Browser",
-          "type": "text/html"
-        },
-        {
           "href": "https://drop.amsyarputra.net",
-          "title": "PairDrop",
+          "title": "ap. transfer",
           "type": "text/html"
         },
         {
@@ -105,16 +85,6 @@
           "type": "text/html"
         },
         {
-          "href": "https://router.amsyarputra.net",
-          "title": "Router",
-          "type": "text/html"
-        },
-        {
-          "href": "https://sunshine.amsyarputra.net",
-          "title": "Sunshine Admin",
-          "type": "text/html"
-        },
-        {
           "href": "https://convert.amsyarputra.net",
           "title": "ConvertX",
           "type": "text/html"
@@ -127,16 +97,6 @@
         {
           "href": "https://paste.amsyarputra.net",
           "title": "PrivateBin",
-          "type": "text/html"
-        },
-        {
-          "href": "https://beszel.amsyarputra.net",
-          "title": "Beszel",
-          "type": "text/html"
-        },
-        {
-          "href": "https://actions.amsyarputra.net",
-          "title": "OliveTin Actions",
           "type": "text/html"
         }
       ]

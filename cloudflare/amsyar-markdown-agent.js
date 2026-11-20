@@ -28,7 +28,7 @@ const SERVICES = [
   },
   {
     key: "lab",
-    name: "Amsyar Lab",
+    name: "ap. Lab",
     url: "https://lab.amsyarputra.net",
     description: "Image, media, OCR and file tools; temporary server uploads. Cloudflare Access required.",
     access: "cloudflare-access"
@@ -46,34 +46,6 @@ const SERVICES = [
     url: "https://amsyarputra.net",
     description: "Public GitHub Pages homepage",
     access: "public"
-  },
-  {
-    key: "home",
-    name: "Home Dashboard",
-    url: "https://home.amsyarputra.net",
-    description: "Main private home dashboard",
-    access: "cloudflare-access"
-  },
-  {
-    key: "dns",
-    name: "Technitium DNS",
-    url: "https://dns.amsyarputra.net",
-    description: "DNS admin and local resolver",
-    access: "cloudflare-access"
-  },
-  {
-    key: "docker",
-    name: "Docker",
-    url: "https://docker.amsyarputra.net",
-    description: "Portainer container management",
-    access: "cloudflare-access"
-  },
-  {
-    key: "files",
-    name: "Files",
-    url: "https://files.amsyarputra.net",
-    description: "File Browser web file manager",
-    access: "cloudflare-access"
   },
   {
     key: "drop",
@@ -130,34 +102,6 @@ const SERVICES = [
     name: "PrivateBin",
     url: "https://paste.amsyarputra.net",
     description: "Encrypted paste sharing service",
-    access: "cloudflare-access"
-  },
-  {
-    key: "beszel",
-    name: "Beszel",
-    url: "https://beszel.amsyarputra.net",
-    description: "Mac mini host metrics and container monitoring",
-    access: "cloudflare-access"
-  },
-  {
-    key: "router",
-    name: "Router",
-    url: "https://router.amsyarputra.net",
-    description: "ASUS router administration",
-    access: "cloudflare-access"
-  },
-  {
-    key: "sunshine",
-    name: "Sunshine Admin",
-    url: "https://sunshine.amsyarputra.net",
-    description: "Game streaming host admin",
-    access: "cloudflare-access"
-  },
-  {
-    key: "actions",
-    name: "OliveTin Actions",
-    url: "https://actions.amsyarputra.net",
-    description: "Protected action panel for safe Mac mini maintenance tasks",
     access: "cloudflare-access"
   }
 ];
@@ -244,7 +188,7 @@ async function proxyStatusApi(request) {
         ? null
         : JSON.stringify({
             status: "unknown",
-            service: "amsyarputra.net home portal",
+            service: "ap. Mini Hosting portal",
             error: "status_api_unreachable"
           }, null, 2),
       {
@@ -313,7 +257,7 @@ function apiCatalog() {
           {
             href: `${SITE_ORIGIN}/.well-known/portal-status`,
             type: "application/json",
-            title: "Home portal hostname status"
+            title: "Portal hostname status"
           },
           {
             href: STATUS_API,
@@ -335,7 +279,7 @@ function openApiDocument() {
   return {
     openapi: "3.1.0",
     info: {
-      title: "Amsyar Putra Site Metadata API",
+      title: "ap. Mini Hosting Site Metadata API",
       version: "3.2.1",
       description: "Public metadata, discovery, markdown, and public reachability status forwarding endpoints."
     },
@@ -403,7 +347,7 @@ function openApiDocument() {
 }
 
 function apiDocs() {
-  return `# Amsyar Putra Site Metadata API
+  return `# ap. Mini Hosting Site Metadata API
 
 This Worker provides public metadata and discovery endpoints for amsyarputra.net.
 
@@ -429,11 +373,11 @@ Mini Booth uses its public /healthz endpoint. A successful health response does 
 }
 
 function homepageMarkdown() {
-  return `# Amsyar Putra
+  return `# ap. Mini Hosting
 
 **TECH PORTAL**
 
-Personal homepage for quick access to public links, tools, and selected private services.
+Independent portal for useful applications and selected protected tools.
 
 ## Main links
 
@@ -444,12 +388,11 @@ Personal homepage for quick access to public links, tools, and selected private 
 - [Spotify](https://open.spotify.com)
 - [ChatGPT](https://chatgpt.com)
 - [Steam](https://store.steampowered.com)
-- [Email](mailto:work@amsyarputra.net)
 - [Google Account](https://myaccount.google.com)
 
 ## Home portal
 
-Private services are protected through Cloudflare Access, VPN, or local authentication. Direct DDNS fallback links are intentionally not published here.
+Private services are protected through Cloudflare Access, VPN, or local authentication. Administration and internal network details are not published.
 
 ${serviceListMarkdown()}
 

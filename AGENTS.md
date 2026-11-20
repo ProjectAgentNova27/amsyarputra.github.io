@@ -19,3 +19,10 @@ exceptions/runtime adoption need owner approval. Do not mass-deploy for branding
 
 Homelab infrastructure changes require its live AGENTS.md and maintenance SOP.
 Never touch Technitium; retain legacy resources until separate retirement approval.
+
+Public privacy policy: use ap. Mini Hosting, not operator identity or location.
+Publish only selected user-facing applications; exclude infrastructure administration,
+private network identifiers, live host metrics and private projects from all public
+pages, discovery metadata and Worker inventories. Nominal installed storage capacity
+may be displayed. Maintain existing functional domains and private security controls;
+never assume hiding a link changes access. Keep private records in the private repository.

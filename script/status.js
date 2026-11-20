@@ -1,5 +1,5 @@
 const STATUS_ENDPOINT = 'https://status-api.amsyarputra.net/status.json';
-const KNOWN_STATUS_KEYS = ['website','docs','home','dns','docker','files','drop','shlink','short','tools','pdf','emu','booth','photo','lab','convert','news','paste','beszel','router','sunshine','actions'];
+const KNOWN_STATUS_KEYS = ['website','docs','drop','shlink','short','tools','pdf','emu','booth','photo','lab','convert','news','paste'];
 function normaliseStatus(value) {
     const status=String(value || '').toLowerCase();
     if (status==='online' || status==='ok') return ['online','Online'];
@@ -9,7 +9,7 @@ function normaliseStatus(value) {
 }
 function extractServices(data) {
     if (!data || typeof data!=='object') return [];
-    if (Array.isArray(data.services)) return data.services.filter(service=>service && typeof service==='object');
+    if (Array.isArray(data.services)) return data.services.filter(service=>service && typeof service==='object' && KNOWN_STATUS_KEYS.includes(service.key));
     return Object.entries(data).filter(([key,value])=>KNOWN_STATUS_KEYS.includes(key) && value && typeof value==='object').map(([key,value])=>({...value,key}));
 }
 function setStatus(key,state,text) {

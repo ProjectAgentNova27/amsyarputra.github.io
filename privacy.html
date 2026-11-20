@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Privacy | Amsyar Putra</title>
+    <title>Privacy | ap. Mini Hosting</title>
 
     <meta name="description" content="Privacy information for amsyarputra.net.">
     <meta name="theme-color" content="#111317">
@@ -14,15 +14,15 @@
     <link rel="apple-touch-icon" href="/favicon.png">
 
 
-    <link rel="stylesheet" href="/style/site.css?v=portal-safari-20261009">
-    <script src="/script/theme.js?v=portal-safari-20261009"></script>
+    <link rel="stylesheet" href="/style/site.css?v=portal-privacy-20261120">
+    <script src="/script/theme.js?v=portal-privacy-20261120"></script>
 </head>
 
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell header-inner">
-<a class="brand" href="/" aria-label="Amsyar Putra home"><span class="brand-mark">ap<span>.</span></span><span>Amsyar Putra<small>TECH PORTAL</small></span></a>
-<nav id="site-nav" aria-label="Main navigation"><a href="/#applications">Applications</a><a href="/status.html">System status</a><a href="/vpn.html">Private access</a><a href="mailto:work@amsyarputra.net" class="nav-contact">Get in touch <svg class="icon " aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg></a></nav>
+<a class="brand" href="/" aria-label="ap. Mini Hosting home"><span class="brand-mark">ap<span>.</span></span><span>ap. Mini Hosting<small>TECH PORTAL</small></span></a>
+<nav id="site-nav" aria-label="Main navigation"><a href="/#applications">Applications</a><a href="/status.html">System status</a><a href="/vpn.html">Private access</a></nav>
 <div class="header-actions"><button class="icon-button" data-open-search data-enhancement title="Search applications" aria-label="Search applications"><svg class="icon " aria-hidden="true"><use href="/assets/icons.svg#search"></use></svg></button><button class="icon-button" data-theme-toggle data-enhancement title="Appearance" aria-label="Appearance"><svg class="icon " aria-hidden="true"><use href="/assets/icons.svg#laptop"></use></svg></button><button class="icon-button menu-button" data-menu-toggle data-enhancement title="Open navigation" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><svg class="icon " aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg></button></div>
 </div></header>
     <main class="container" id="main">
@@ -33,13 +33,13 @@
             <h2 class="section-title">Overview</h2>
 
             <p class="intro">
-                This website is a personal tech portal. It provides public links, discovery metadata,
+                This website is an independent tech portal. It provides public links, discovery metadata,
                 and links to selected private services.
             </p>
 
             <p class="warning">
                 Private services are protected through Cloudflare Access, VPN, or local authentication.
-                Direct DDNS fallback links are intentionally not published here.
+                Internal network and administration details are not published here.
             </p>
         </section>
 
@@ -65,12 +65,11 @@
             </p>
             <p class="intro">
                 Progress checkpoints are stored in your browser, with seven-day retention and cleanup
-                when a session starts. Reselect the same game to restore progress. Public and LAN URLs
-                have separate storage. Clearing site data or browser storage eviction can remove saves;
+                when a session starts. Reselect the same game to restore progress. Different browser origins have separate storage. Clearing site data or browser storage eviction can remove saves;
                 export saves for a permanent backup. Emulator assets may be cached, but selected game
                 and BIOS files are not. Emulator settings, control mappings and cheats are also
                 stored locally per game and remain until site data is cleared. They are not synced
-                between devices or public/LAN hostnames. The simulated DS microphone does not record audio.
+                between devices or browser origins. The simulated DS microphone does not record audio.
             </p>
         </section>
 
@@ -106,9 +105,9 @@
         </section>
 
         <section class="card">
-            <h2 class="section-title">Amsyar Lab</h2>
+            <h2 class="section-title">ap. Lab</h2>
             <p>
-                Lab requires Cloudflare Access externally, or home-network/VPN access via its LAN hostname. Unlike the browser Emulator,
+                Lab requires Cloudflare Access externally, or authorized private access. Unlike the browser Emulator,
                 Lab uploads selected files to temporary server storage for processing. Completed
                 results expire five minutes after completion and can be deleted sooner. Restarting Lab discards
                 jobs and sessions. Network diagnostic tools are currently disabled.
@@ -116,29 +115,13 @@
         </section>
 
         <section class="card text-card"><h2 class="section-title">Portal preferences and Document Studio</h2><p>The portal stores only your appearance preference in local browser storage. Search and category filtering stay in the current page; no analytics or tracking scripts are added by the portal.</p><p>Document Studio processes documents on your device. Recoverable sessions and optional saved projects use browser-managed storage, which can be evicted. Export backups for durable copies. Core editing/export works offline after caching; optional English OCR needs its local assets cached separately.</p></section>
-        <section class="card">
-            <h2 class="section-title">Contact</h2>
-
-            <div class="links">
-                <a href="mailto:work@amsyarputra.net" class="link">
-                    <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#mail"></use></svg>
-                    <span>Email</span>
-                    <small>work@amsyarputra.net</small>
-                </a>
-
-                <a href="/" class="link">
-                    <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#house"></use></svg>
-                    <span>Home</span>
-                    <small>Return to homepage</small>
-                </a>
-            </div>
-        </section>
+        <section class="card"><h2 class="section-title">Security reporting</h2><p>See the <a href="/.well-known/security.txt">security contact policy</a> for responsible disclosure.</p></section>
 
 
     </main>
-<footer class="site-footer shell"><div><a class="footer-brand" href="/">Amsyar Putra<span>.</span></a><p>A personal corner of the internet, built around useful tools.</p></div><nav aria-label="Footer"><a href="/status.html">Status</a><a href="/privacy.html">Privacy</a><a href="/vpn.html">Private access</a><a href="mailto:work@amsyarputra.net">Contact <svg class="icon " aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg></a></nav><div class="footer-bottom"><span>&copy; <span id="year">2026</span> Amsyar Putra</span><a href="https://github.com/ProjectAgentNova27" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon " aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"></use></svg></a></div></footer>
+<footer class="site-footer shell"><div><a class="footer-brand" href="/">ap. Mini Hosting</a><p>Independent applications, built around useful tools.</p></div><nav aria-label="Footer"><a href="/status.html">Status</a><a href="/privacy.html">Privacy</a><a href="/vpn.html">Private access</a></nav><div class="footer-bottom"><span>&copy; <span id="year">2026</span> ap. Mini Hosting</span></div></footer>
 
-    <script src="/script/main.js?v=portal-safari-20261009" defer></script>
+    <script src="/script/main.js?v=portal-privacy-20261120" defer></script>
 </body>
 
 </html>

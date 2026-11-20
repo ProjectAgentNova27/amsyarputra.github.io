@@ -1,6 +1,6 @@
 # Technology portal redesign - approved source release
 
-Checkpoint: 9 October 2026, Asia/Singapore. Base website commit6514060. Public
+Checkpoint: 9 October 2026. Base website commit6514060. Public
 source was clean and matched origin/main at preflight. The owner explicitly approved
 publication on 9 October 2026. This source release requires separate Pages build and
 live-site verification, recorded in the private operations documentation.
@@ -14,7 +14,7 @@ mandatory build, backend, container, analytics or runtime third-party scripts.
 The premium charcoal/cyan identity uses local Inter variable typography, generated
 editorial technology artwork and a small static Lucide symbol sprite. The artwork
 is conceptual, not an application screenshot or representation of actual hardware.
-Hero, asymmetrical four-app feature grid, searchable21-destination directory,
+Hero, asymmetrical four-app feature grid, searchable application directory,
 everyday links, contact/footer and shared supporting-page navigation form one system.
 
 - style/site.css: centralized dark/light tokens, fixed responsive type sizes,
@@ -39,7 +39,7 @@ All original homepage destinations/status keys and protected/public distinctions
 contacts/social/external links retained. Source discovery catalog, machine endpoints,
 Worker sources, robots, sitemap, security files, OPML, CNAME and favicon unchanged.
 Canonical/OG/Twitter links preserved; existing OG image retained. VPN noindex/nofollow
-and moonlight-sunshine fragment retained. Privacy/VPN explanations preserved; privacy
+and private-access guidance retained. Privacy/VPN explanations preserved; privacy
 adds appearance storage and Document Studio's local/evictable browser storage.
 404 now shares the visual system. Legacy Font Awesome CDN removed from these pages.
 Worker inventory/contract unchanged, so no new Worker publication needed for design.
