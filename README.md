@@ -9,6 +9,7 @@ Independent application portal, hosted on GitHub Pages and fronted by Cloudflare
 - `/status.html` — selected hostname reachability, not authenticated backend health.
 - `/vpn.html` — general private-access guidance.
 - `/.well-known/api-catalog.json` — static discovery catalog.
+- `/tools/qr/` - ap. qr, an installable browser utility for on-device QR generation and long-text splitting. Offline after setup; submitted text is not sent to a server.
 
 The platform uses browser-first processing where supported. Nominal installed storage is shown for context; live host telemetry, operator identity, location, internal network and administration details are not published.
 

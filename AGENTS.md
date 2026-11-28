@@ -26,3 +26,8 @@ private network identifiers, live host metrics and private projects from all pub
 pages, discovery metadata and Worker inventories. Nominal installed storage capacity
 may be displayed. Maintain existing functional domains and private security controls;
 never assume hiding a link changes access. Keep private records in the private repository.
+
+Owner-approved public discovery includes ap. qr at `/tools/qr/` in the
+application directory and catalogs, including the Markdown Worker. Keep its
+noindex policy and do not add a backend status check for this static utility.
+The approval applies only to ap. qr; personal-only apps remain excluded.

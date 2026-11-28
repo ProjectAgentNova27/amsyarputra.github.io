@@ -30,6 +30,11 @@
       ],
       "item": [
         {
+          "href": "https://amsyarputra.net/tools/qr/",
+          "title": "ap. qr - on-device QR generation and offline support",
+          "type": "text/html"
+        },
+        {
           "href": "https://docs.amsyarputra.net",
           "title": "Document Studio - on-device scanning and offline document export",
           "type": "text/html"

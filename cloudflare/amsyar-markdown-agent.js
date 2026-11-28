@@ -106,6 +106,15 @@ const SERVICES = [
   }
 ];
 
+const APPLICATIONS = [
+  {
+    name: "ap. qr",
+    url: `${SITE_ORIGIN}/tools/qr/`,
+    description: "On-device QR generation, paragraph- and sentence-aware splitting, image download and sharing, and offline use after setup; no server-side text processing",
+    access: "public"
+  },
+  ...SERVICES
+];
 export default {
   async fetch(request) {
     const url = new URL(request.url);
@@ -265,7 +274,7 @@ function apiCatalog() {
             title: "Dedicated portal status API"
           }
         ],
-        item: SERVICES.map((service) => ({
+        item: APPLICATIONS.map((service) => ({
           href: service.url,
           title: service.name,
           type: "text/html"
@@ -447,7 +456,7 @@ Explicit download QR sharing uploads only an encrypted finished copy for up to
 }
 
 function serviceListMarkdown() {
-  return SERVICES.map((service) => {
+  return APPLICATIONS.map((service) => {
     const access =
       service.access === "public"
         ? "Public"
